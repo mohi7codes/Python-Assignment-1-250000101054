@@ -1,0 +1,6 @@
+a = list((10, 20, 30))
+b = tuple([10, 20, 30])
+c = dict(name="Mohit", age=20)
+print(a)
+print(b)
+print(c)

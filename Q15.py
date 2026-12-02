@@ -1,0 +1,9 @@
+a = float(input("Enter marks 1: "))
+b = float(input("Enter marks 2: "))
+c = float(input("Enter marks 3: "))
+d = float(input("Enter marks 4: "))
+e = float(input("Enter marks 5: "))
+total = a + b + c + d + e
+average = total / 5
+print("Total =", total)
+print("Average =", average)
